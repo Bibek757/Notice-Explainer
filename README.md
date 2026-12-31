@@ -57,41 +57,10 @@ prompt_log.md     prompt versions and results
 reflection.md     one-page reflection
 ```
 
-## 6. Testing
-- Offline unit tests (no key): `pytest -q`. Covers parsing, validation, retry, injection flag, deadline check, retrieval, chat memory.
-- Upload tests (manual): a clear printed image, a phone photo of a Nepali notice, a text-based PDF, a scanned PDF, and a blurry or cropped image. Record whether the extracted text was correct in `tests/results.csv` notes.
-- Live evaluation: `python tests/run_eval.py` runs 10 cases (7 normal, 3 tricky) and writes `tests/results.csv`. Fill the manual score and failure note columns.
-
-### Results (fill in after running)
-| Metric | Value |
-|---|---|
-| Automatic checks passed | __ / 10 |
-| Manual: correct / partial / wrong | __ / __ / __ |
-| Tricky cases passed | __ / 3 |
-
-### Failures found (fill in)
-1. 
-2. 
-3. 
-
-## 7. Screenshots
-Add your own screenshots to a `screenshots/` folder and link them here:
-- `screenshots/explain_tab.png`
-- `screenshots/followup_chat.png`
-- `screenshots/tricky_injection.png`
-
-## 8. Limits
+## 6. Limits
 - Not legal, financial, or medical advice. It only explains what the text says.
 - The glossary is small (13 documents). Terms outside it are explained from model knowledge and marked "general knowledge".
 - Image and scanned-PDF transcription depends on a vision model. Blurry, cropped, handwritten or low-light pages can give wrong text. Always check extracted text before pressing Explain. PDFs are limited to 10 MB, and OCR is limited to 10 scanned pages per upload.
 - Nepali output quality depends on the model and can contain awkward phrasing.
 - Bikram Sambat dates are copied as written and never converted.
 - Free API tiers have rate limits.
-
-## 9. Lessons learned (write your own)
-- 
-- 
-- 
-
-## 10. Deploy
-Hugging Face Spaces: create a Space with SDK "Gradio", upload these files, add `GROQ_API_KEY` under Settings > Secrets. Do not upload `.env`.

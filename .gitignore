@@ -1,0 +1,13 @@
+.env
+.chroma/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+tests/results_live.json
+screenshots/
+/*.md
+!/README.md
+frontend/node_modules/
+frontend/dist/
